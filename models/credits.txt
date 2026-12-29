@@ -3,7 +3,7 @@ Vehicle models and reference gallery
 
 All 29 interactive GLB files are original, independent visual studies made for this preview. Each vehicle uses a separate mesh with its own proportions and detailing. The studio gallery and hotel illustration were generated for this project. No third-party vehicle model or manufacturer CAD data was used.
 
-The seating and luggage diagrams, dimensions, trim, door travel and interiors are indicative. A final quote from an operator is required to confirm vehicle type, accessibility, seating, luggage space and service availability. The public preview cannot send requests or confirm a booking.
+Exterior point clouds are projected from those meshes and encoded with meshoptimizer. The seating and luggage diagrams, dimensions and trim are indicative. A final quote from an operator is required to confirm vehicle type, accessibility, seating, luggage space and service availability. The public preview cannot send requests or confirm a booking.
 
 Vehicle names and emblems identify the vehicles depicted. No manufacturer endorsement is implied.
 

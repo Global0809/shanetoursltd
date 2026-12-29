@@ -6,39 +6,39 @@ An interactive itinerary preview for international airport and city hotel transf
 
 ## Fleet
 
-The 3D models are original visual studies. Interiors and luggage diagrams are illustrative. The operator must confirm the vehicle, availability and luggage space. The reference gallery uses AI illustrations.
+Each vehicle has an interactive point cloud and an optional solid exterior. The shapes and luggage diagrams are illustrative. The operator must confirm the vehicle, availability and luggage space. The reference gallery uses AI illustrations.
 
 | Vehicle | Preview |
 |---|---|
-| Mercedes-Benz S-Class | Interactive model |
-| Mercedes-Benz E-Class | Interactive model |
-| Mercedes-Benz V-Class | Interactive model |
-| BMW 7 Series | Interactive model |
-| BMW 5 Series | Interactive model |
-| Mercedes-Maybach S-Class | Interactive model |
-| Toyota Prius | Interactive model |
-| Volkswagen Passat | Interactive model |
-| Peugeot 308 | Interactive model |
-| Ford Mondeo | Interactive model |
-| Opel Vectra | Interactive model |
-| Toyota Avensis | Interactive model |
-| Volkswagen Passat Estate | Interactive model |
-| Toyota Prius+ | Interactive model |
-| Ford Mondeo Estate | Interactive model |
-| Ford Galaxy | Interactive model |
-| Mercedes-Benz Vito | Interactive model |
-| Volkswagen Touran | Interactive model |
-| Ford Transit | Interactive model |
-| Volkswagen Transporter | Interactive model |
-| Mercedes-Benz Sprinter | Interactive model |
-| Midi Coach | Interactive model |
-| Executive Coach | Interactive model |
-| Double-decker Coach | Interactive model |
-| Range Rover Autobiography | Interactive model |
-| BMW X5 | Interactive model |
-| Toyota Alphard | Interactive model |
-| Toyota HiAce | Interactive model |
-| Mercedes-Benz Viano | Interactive model |
+| Mercedes-Benz S-Class | Particle and solid exterior |
+| Mercedes-Benz E-Class | Particle and solid exterior |
+| Mercedes-Benz V-Class | Particle and solid exterior |
+| BMW 7 Series | Particle and solid exterior |
+| BMW 5 Series | Particle and solid exterior |
+| Mercedes-Maybach S-Class | Particle and solid exterior |
+| Toyota Prius | Particle and solid exterior |
+| Volkswagen Passat | Particle and solid exterior |
+| Peugeot 308 | Particle and solid exterior |
+| Ford Mondeo | Particle and solid exterior |
+| Opel Vectra | Particle and solid exterior |
+| Toyota Avensis | Particle and solid exterior |
+| Volkswagen Passat Estate | Particle and solid exterior |
+| Toyota Prius+ | Particle and solid exterior |
+| Ford Mondeo Estate | Particle and solid exterior |
+| Ford Galaxy | Particle and solid exterior |
+| Mercedes-Benz Vito | Particle and solid exterior |
+| Volkswagen Touran | Particle and solid exterior |
+| Ford Transit | Particle and solid exterior |
+| Volkswagen Transporter | Particle and solid exterior |
+| Mercedes-Benz Sprinter | Particle and solid exterior |
+| Midi Coach | Particle and solid exterior |
+| Executive Coach | Particle and solid exterior |
+| Double-decker Coach | Particle and solid exterior |
+| Range Rover Autobiography | Particle and solid exterior |
+| BMW X5 | Particle and solid exterior |
+| Toyota Alphard | Particle and solid exterior |
+| Toyota HiAce | Particle and solid exterior |
+| Mercedes-Benz Viano | Particle and solid exterior |
 
 ## Credits
 
