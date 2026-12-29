@@ -1,0 +1,350 @@
+[
+  {
+    "id": "s-class",
+    "name": "Mercedes-Benz S-Class",
+    "category": "VIP sedan",
+    "seats": 3,
+    "bags": 2,
+    "images": [
+      "fleet/s-class-front.webp",
+      "fleet/s-class-rear.webp"
+    ],
+    "description": "A long-wheelbase saloon with generous rear legroom and a separate boot."
+  },
+  {
+    "id": "e-class",
+    "name": "Mercedes-Benz E-Class",
+    "category": "Executive sedan",
+    "seats": 3,
+    "bags": 2,
+    "images": [
+      "fleet/e-class-front.webp",
+      "fleet/e-class-rear.webp"
+    ],
+    "description": "An executive saloon for business trips with a colleague or two."
+  },
+  {
+    "id": "v-class",
+    "name": "Mercedes-Benz V-Class",
+    "category": "Business van",
+    "seats": 7,
+    "bags": 6,
+    "images": [
+      "fleet/v-class-front.webp",
+      "fleet/v-class-rear.webp"
+    ],
+    "description": "Sliding doors and a spacious passenger cabin make boarding easy for families."
+  },
+  {
+    "id": "7-series",
+    "name": "BMW 7 Series",
+    "category": "VIP sedan",
+    "seats": 3,
+    "bags": 2,
+    "images": [
+      "fleet/7-series-front.webp",
+      "fleet/7-series-rear.webp"
+    ],
+    "description": "A full-size luxury saloon with a broad rear bench and room to stretch out."
+  },
+  {
+    "id": "5-series",
+    "name": "BMW 5 Series",
+    "category": "Executive sedan",
+    "seats": 3,
+    "bags": 2,
+    "images": [
+      "fleet/5-series-front.webp",
+      "fleet/5-series-rear.webp"
+    ],
+    "description": "A business saloon with a deep boot for a pair of suitcases."
+  },
+  {
+    "id": "maybach",
+    "name": "Mercedes-Maybach S-Class",
+    "category": "VIP limousine",
+    "seats": 2,
+    "bags": 2,
+    "images": [
+      "fleet/maybach-front.webp",
+      "fleet/maybach-rear.webp"
+    ],
+    "description": "An extended wheelbase gives two rear passengers extra space and privacy."
+  },
+  {
+    "id": "prius",
+    "name": "Toyota Prius",
+    "category": "Standard car",
+    "seats": 3,
+    "bags": 2,
+    "images": [
+      "fleet/prius-front.webp",
+      "fleet/prius-rear.webp"
+    ],
+    "description": "A compact hybrid with a liftback for easy luggage access."
+  },
+  {
+    "id": "passat",
+    "name": "Volkswagen Passat",
+    "category": "Standard car",
+    "seats": 3,
+    "bags": 3,
+    "images": [
+      "fleet/passat-front.webp",
+      "fleet/passat-rear.webp"
+    ],
+    "description": "A four-door saloon with a roomy cabin and a separate boot."
+  },
+  {
+    "id": "308",
+    "name": "Peugeot 308",
+    "category": "Standard car",
+    "seats": 3,
+    "bags": 2,
+    "images": [
+      "fleet/308-front.webp",
+      "fleet/308-rear.webp"
+    ],
+    "description": "A compact five-door hatchback suited to travellers with lighter luggage."
+  },
+  {
+    "id": "mondeo",
+    "name": "Ford Mondeo",
+    "category": "Standard car",
+    "seats": 3,
+    "bags": 3,
+    "images": [
+      "fleet/mondeo-front.webp",
+      "fleet/mondeo-rear.webp"
+    ],
+    "description": "A large family car with a wide rear bench and ample luggage space."
+  },
+  {
+    "id": "vectra",
+    "name": "Opel Vectra",
+    "category": "Standard car",
+    "seats": 3,
+    "bags": 2,
+    "images": [
+      "fleet/vectra-front.webp",
+      "fleet/vectra-rear.webp"
+    ],
+    "description": "A traditional four-door saloon for small parties."
+  },
+  {
+    "id": "avensis",
+    "name": "Toyota Avensis",
+    "category": "Standard car",
+    "seats": 3,
+    "bags": 3,
+    "images": [
+      "fleet/avensis-front.webp",
+      "fleet/avensis-rear.webp"
+    ],
+    "description": "A midsize saloon with space for three passengers and their suitcases."
+  },
+  {
+    "id": "passat-estate",
+    "name": "Volkswagen Passat Estate",
+    "category": "Estate",
+    "seats": 4,
+    "bags": 4,
+    "images": [
+      "fleet/passat-estate-front.webp",
+      "fleet/passat-estate-rear.webp"
+    ],
+    "description": "A full-length cargo area with a wide tailgate for larger luggage."
+  },
+  {
+    "id": "prius-plus",
+    "name": "Toyota Prius+",
+    "category": "Estate",
+    "seats": 4,
+    "bags": 4,
+    "images": [
+      "fleet/prius-plus-front.webp",
+      "fleet/prius-plus-rear.webp"
+    ],
+    "description": "A tall hybrid with extra luggage space when the third row folds away."
+  },
+  {
+    "id": "mondeo-estate",
+    "name": "Ford Mondeo Estate",
+    "category": "Estate",
+    "seats": 4,
+    "bags": 4,
+    "images": [
+      "fleet/mondeo-estate-front.webp",
+      "fleet/mondeo-estate-rear.webp"
+    ],
+    "description": "A long cargo floor makes this estate a good fit for extended stays."
+  },
+  {
+    "id": "galaxy",
+    "name": "Ford Galaxy",
+    "category": "Minivan",
+    "seats": 5,
+    "bags": 4,
+    "images": [
+      "fleet/galaxy-front.webp",
+      "fleet/galaxy-rear.webp"
+    ],
+    "description": "A family carrier with a high roof and flexible seating."
+  },
+  {
+    "id": "vito",
+    "name": "Mercedes-Benz Vito",
+    "category": "Business van",
+    "seats": 8,
+    "bags": 8,
+    "images": [
+      "fleet/vito-front.webp",
+      "fleet/vito-rear.webp"
+    ],
+    "description": "A roomy passenger van with sliding doors for easy access at the terminal."
+  },
+  {
+    "id": "touran",
+    "name": "Volkswagen Touran",
+    "category": "Minivan",
+    "seats": 5,
+    "bags": 3,
+    "images": [
+      "fleet/touran-front.webp",
+      "fleet/touran-rear.webp"
+    ],
+    "description": "A compact people carrier with individual second-row seating."
+  },
+  {
+    "id": "transit",
+    "name": "Ford Transit",
+    "category": "Minibus",
+    "seats": 12,
+    "bags": 12,
+    "images": [
+      "fleet/transit-front.webp",
+      "fleet/transit-rear.webp"
+    ],
+    "description": "A high-roof minibus that keeps a larger party together."
+  },
+  {
+    "id": "transporter",
+    "name": "Volkswagen Transporter",
+    "category": "Minivan",
+    "seats": 8,
+    "bags": 8,
+    "images": [
+      "fleet/transporter-front.webp",
+      "fleet/transporter-rear.webp"
+    ],
+    "description": "A full-size van with multiple rows of seating for groups and families."
+  },
+  {
+    "id": "sprinter",
+    "name": "Mercedes-Benz Sprinter",
+    "category": "Minibus",
+    "seats": 16,
+    "bags": 16,
+    "images": [
+      "fleet/sprinter-front.webp",
+      "fleet/sprinter-rear.webp"
+    ],
+    "description": "A tall passenger cabin with an aisle between the seats."
+  },
+  {
+    "id": "midi-coach",
+    "name": "Midi Coach",
+    "category": "Coach",
+    "seats": 35,
+    "bags": 35,
+    "images": [
+      "fleet/midi-coach-front.webp",
+      "fleet/midi-coach-rear.webp"
+    ],
+    "description": "A compact touring coach for medium-sized groups travelling to one hotel."
+  },
+  {
+    "id": "coach",
+    "name": "Executive Coach",
+    "category": "Coach",
+    "seats": 55,
+    "bags": 55,
+    "images": [
+      "fleet/coach-front.webp",
+      "fleet/coach-rear.webp"
+    ],
+    "description": "A full-size touring coach with luggage storage beneath the passenger cabin."
+  },
+  {
+    "id": "double-decker",
+    "name": "Double-decker Coach",
+    "category": "Coach",
+    "seats": 74,
+    "bags": 74,
+    "images": [
+      "fleet/double-decker-front.webp",
+      "fleet/double-decker-rear.webp"
+    ],
+    "description": "Two passenger decks for large groups. Hotel access requires confirmation."
+  },
+  {
+    "id": "range-rover",
+    "name": "Range Rover Autobiography",
+    "category": "Luxury SUV",
+    "seats": 4,
+    "bags": 4,
+    "images": [
+      "fleet/range-rover-front.webp",
+      "fleet/range-rover-rear.webp"
+    ],
+    "description": "A high seating position, a wide rear bench and a split tailgate."
+  },
+  {
+    "id": "x5",
+    "name": "BMW X5",
+    "category": "Luxury SUV",
+    "seats": 4,
+    "bags": 4,
+    "images": [
+      "fleet/x5-front.webp",
+      "fleet/x5-rear.webp"
+    ],
+    "description": "A large SUV with raised seating and a broad opening for luggage."
+  },
+  {
+    "id": "alphard",
+    "name": "Toyota Alphard",
+    "category": "Business van",
+    "seats": 6,
+    "bags": 4,
+    "images": [
+      "fleet/alphard-front.webp",
+      "fleet/alphard-rear.webp"
+    ],
+    "description": "A high-roof executive minivan with wide sliding doors."
+  },
+  {
+    "id": "hiace",
+    "name": "Toyota HiAce",
+    "category": "Minibus",
+    "seats": 9,
+    "bags": 8,
+    "images": [
+      "fleet/hiace-front.webp",
+      "fleet/hiace-rear.webp"
+    ],
+    "description": "A multi-row passenger van for groups with moderate luggage."
+  },
+  {
+    "id": "viano",
+    "name": "Mercedes-Benz Viano",
+    "category": "Business van",
+    "seats": 7,
+    "bags": 6,
+    "images": [
+      "fleet/viano-front.webp",
+      "fleet/viano-rear.webp"
+    ],
+    "description": "A full-size passenger van with easy side access and a tall cabin."
+  }
+]
