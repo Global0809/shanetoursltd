@@ -1,0 +1,1 @@
+import{a0 as r,a1 as n}from"./engine-BO0bTcTI.js";const t=new Map,a=new r().setMeshoptDecoder(n);function d(o){if(t.has(o))return t.get(o);const s=a.loadAsync("/shanetoursltd/"+o).then(e=>e.scene).catch(e=>{throw t.delete(o),e});t.set(o,s);for(const e of t.keys()){if(t.size<=3)break;e!==o&&!e.endsWith("/s-class.glb")&&t.delete(e)}return s}export{d as getCar};

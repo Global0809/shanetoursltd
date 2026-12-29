@@ -1,0 +1,39 @@
+Shane Tours Limited | The Art of Arrival
+Vehicle models and reference gallery
+
+All 29 interactive GLB files are original, independent visual studies made for this preview. Each vehicle uses a separate mesh with its own proportions and detailing. The studio gallery and hotel illustration were generated for this project. No third-party vehicle model or manufacturer CAD data was used.
+
+The seating and luggage diagrams, dimensions, trim, door travel and interiors are indicative. A final quote from an operator is required to confirm vehicle type, accessibility, seating, luggage space and service availability. The public preview cannot send requests or confirm a booking.
+
+Vehicle names and emblems identify the vehicles depicted. No manufacturer endorsement is implied.
+
+Model index
+Mercedes-Benz S-Class    s-class.glb
+Mercedes-Benz E-Class    e-class.glb
+Mercedes-Benz V-Class    v-class.glb
+BMW 7 Series    7-series.glb
+BMW 5 Series    5-series.glb
+Mercedes-Maybach S-Class    maybach.glb
+Toyota Prius    prius.glb
+Volkswagen Passat    passat.glb
+Peugeot 308    308.glb
+Ford Mondeo    mondeo.glb
+Opel Vectra    vectra.glb
+Toyota Avensis    avensis.glb
+Volkswagen Passat Estate    passat-estate.glb
+Toyota Prius+    prius-plus.glb
+Ford Mondeo Estate    mondeo-estate.glb
+Ford Galaxy    galaxy.glb
+Mercedes-Benz Vito    vito.glb
+Volkswagen Touran    touran.glb
+Ford Transit    transit.glb
+Volkswagen Transporter    transporter.glb
+Mercedes-Benz Sprinter    sprinter.glb
+Midi Coach    midi-coach.glb
+Executive Coach    coach.glb
+Double-decker Coach    double-decker.glb
+Range Rover Autobiography    range-rover.glb
+BMW X5    x5.glb
+Toyota Alphard    alphard.glb
+Toyota HiAce    hiace.glb
+Mercedes-Benz Viano    viano.glb
