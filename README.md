@@ -4,6 +4,10 @@
 
 A two-service itinerary preview for international airport and city hotel transfers. Choose a route, dates, vehicle and travel preferences, then print an itinerary. Use sample contact details only. No quotes, reservations, payments or messages are sent. Trip details stay in this browser tab, and can be cleared under Preview terms.
 
+## Airport map
+
+[Explore the map](https://global0809.github.io/shanetoursltd/#destination-map) to find a city, filter by country and start planning from an airport. Drag to rotate and pinch to zoom. The list also works in Simple view. [Explore all 20 interactions](EFFECTS.md).
+
 ## Fleet
 
 Each vehicle has an interactive point cloud and an optional solid exterior. The shapes and luggage diagrams are illustrative. The operator must confirm the vehicle, availability and luggage space. The reference gallery uses AI illustrations.
