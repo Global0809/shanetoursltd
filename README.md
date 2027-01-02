@@ -1,8 +1,8 @@
 # Shane Tours Limited
 
-[Explore The Art of Arrival](https://global0809.github.io/shanetoursltd/)
+[Plan an airport transfer](https://global0809.github.io/shanetoursltd/)
 
-An interactive itinerary preview for international airport and city hotel transfers. Choose a route, dates, vehicle and travel preferences, then print an itinerary. Use sample contact details only. No quotes, reservations, payments or messages are sent. Trip details stay in this browser tab, and can be cleared under Preview terms.
+A two-service itinerary preview for international airport and city hotel transfers. Choose a route, dates, vehicle and travel preferences, then print an itinerary. Use sample contact details only. No quotes, reservations, payments or messages are sent. Trip details stay in this browser tab, and can be cleared under Preview terms.
 
 ## Fleet
 
